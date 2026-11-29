@@ -35,8 +35,16 @@
 
 ## Скриншоты
 
-_Добавить в `docs/screenshots/` и перечислить здесь после публикации: главная, каталог, карточка игры,
-цены, платформы, список желаемого, о данных; тёмная и светлая темы; ширины 1280, 768 и 320 px._
+В `docs/screenshots/` лежат снимки страниц в тёмной (`black_*`) и светлой (`white_*`) темах при ширине 1280, 768 и 320 px. Ниже версии 1280×800; остальные размеры открываются по ссылкам. Карточка игры (`game.html`) зависит от параметра адреса, поэтому в набор не вошла.
+
+| Страница | Тёмная тема | Светлая тема | Другие размеры |
+|---|---|---|---|
+| Главная | <img src="docs/screenshots/black_general_1280_800.jpg" width="300" alt="Главная, тёмная тема"> | <img src="docs/screenshots/white_general_1280_800.jpg" width="300" alt="Главная, светлая тема"> | [768 тёмная](docs/screenshots/black_general_768_1024.jpg), [768 светлая](docs/screenshots/white_general_768_1024.jpg), [320 тёмная](docs/screenshots/black_general_320_1024.jpg), [320 светлая](docs/screenshots/white_general_320_1024.jpg) |
+| Каталог | <img src="docs/screenshots/black_catalog_1280_800.jpg" width="300" alt="Каталог, тёмная тема"> | <img src="docs/screenshots/white_catalog_1280_800.jpg" width="300" alt="Каталог, светлая тема"> | [768 тёмная](docs/screenshots/black_catalog_768_1024.jpg), [768 светлая](docs/screenshots/white_catalog_768_1024.jpg), [320 тёмная](docs/screenshots/black_catalog_320_1024.jpg), [320 светлая](docs/screenshots/white_catalog_320_1024.jpg) |
+| Цены | <img src="docs/screenshots/black_prices_1280_800.jpg" width="300" alt="Цены, тёмная тема"> | <img src="docs/screenshots/white_prices_1280_800.jpg" width="300" alt="Цены, светлая тема"> | [768 тёмная](docs/screenshots/black_prices_768_1024.jpg), [768 светлая](docs/screenshots/white_prices_768_1024.jpg), [320 тёмная](docs/screenshots/black_prices_320_1024.jpg), [320 светлая](docs/screenshots/white_prices_320_1024.jpg) |
+| Платформы | <img src="docs/screenshots/black_platforms_1280_800.jpg" width="300" alt="Платформы, тёмная тема"> | <img src="docs/screenshots/white_platforms_1280_800.jpg" width="300" alt="Платформы, светлая тема"> | [768 тёмная](docs/screenshots/black_platforms_768_1024.jpg), [768 светлая](docs/screenshots/white_platforms_768_1024.jpg), [320 тёмная](docs/screenshots/black_platforms_320_1024.jpg), [320 светлая](docs/screenshots/white_platforms_320_1024.jpg) |
+| Список желаемого | <img src="docs/screenshots/black_wishlist_1280_800.jpg" width="300" alt="Список желаемого, тёмная тема"> | <img src="docs/screenshots/white_wishlist_1280_800.jpg" width="300" alt="Список желаемого, светлая тема"> | [768 тёмная](docs/screenshots/black_wishlist_768_1024.jpg), [768 светлая](docs/screenshots/white_wishlist_768_1024.jpg), [320 тёмная](docs/screenshots/black_wishlist_320_1024.jpg), [320 светлая](docs/screenshots/white_wishlist_320_1024.jpg) |
+| О данных | <img src="docs/screenshots/black_about_1280_800.jpg" width="300" alt="О данных, тёмная тема"> | <img src="docs/screenshots/white_about_1280_800.jpg" width="300" alt="О данных, светлая тема"> | [768 тёмная](docs/screenshots/black_about_768_1024.jpg), [768 светлая](docs/screenshots/white_about_768_1024.jpg), [320 тёмная](docs/screenshots/black_about_320_1024.jpg), [320 светлая](docs/screenshots/white_about_320_1024.jpg) |
 
 ## Стек
 
@@ -59,10 +67,10 @@ steam-games-market/
 ├── blocks/     Nested БЭМ: блок/ → блок.css, elements/, modifiers/
 ├── js/         main.js и модули: data, format, wishlist, game-card, catalog, charts ...
 ├── data/       games.json, prices.json, platforms.json
-├── images/     WebP-иллюстрации, заглушка обложки, favicon; src/ — исходники SVG
+├── images/     WebP-иллюстрации, заглушка обложки, favicon
 ├── fonts/      woff2 Rubik и Roboto
 ├── notebooks/  копия ноутбука Colab
-├── docs/       журнал работы и вопросы руководителю
+├── docs/       журнал работы, вопросы руководителю, промпты иллюстраций, скриншоты
 ├── README.md  LICENSE  .gitignore
 ```
 
@@ -104,7 +112,7 @@ steam-games-market/
 - Данные: «Steam Games Dataset 2025» (Kaggle, MIT по данным страницы набора). В репозитории лежит только выборка.
 - Обложки и скриншоты игр принадлежат Valve и правообладателям игр, подгружаются с серверов Steam.
 - Шрифты: Rubik (SIL OFL 1.1), Roboto (Apache 2.0). Библиотеки: Chart.js и Swiper (MIT).
-- Оформительские иллюстрации в `images/`: авторские иллюстрации Клименко Александра Андреевича, созданы для проекта с помощью ИИ-ассистента Raphael AI в виде картинок в формате WebP. Фотографий и чужих материалов в оформлении нет.
+- Оформительские иллюстрации в `images/`: иллюстрации сгенерированы автором проекта, Клименко Александром Андреевичем, в сервисе [Raphael AI](https://raphael.app/ru) по промптам из [docs/illustration-prompts.md](docs/illustration-prompts.md); формат WebP. Фотографий и чужих материалов в оформлении нет.
 
 ## Локальный запуск
 
