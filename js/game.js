@@ -100,10 +100,11 @@ function render(game, games, prices) {
   initTranslate({
     button: $("[data-translate]"),
     target: $("[data-desc]"),
-    status: $("[data-translate-status]"),
-    fallback: $("[data-translate-link]"),
+    note: $("[data-translate-status]"),
     text: game.desc || "",
+    textRu: game.descRu || "",
   });
+
   $("[data-cover]").replaceWith(Object.assign(createCover(game), { className: "game-hero__cover" }));
   $("[data-wish]").replaceChildren(createWishButton(game, (m) => { $("[data-live]").textContent = m; }));
 
