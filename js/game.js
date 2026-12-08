@@ -3,6 +3,7 @@ import { loadGames, loadJSON } from "./data.js";
 import { createCover, createGameCard, createWishButton } from "./game-card.js";
 import { openQuickView } from "./quick-view.js";
 import { openModal } from "./modal.js";
+import { initTranslate } from "./translate.js";
 import { formatPrice, formatPct, formatInt, formatDate, balanceLabel, NO_DATA } from "./format.js";
 
 const root = document.querySelector("[data-game]");
@@ -96,6 +97,13 @@ function render(game, games, prices) {
   setText("[data-date]", `Дата выхода: ${formatDate(game.date)}`);
   setText("[data-genres]", game.genres && game.genres.length ? `Жанры: ${game.genres.join(", ")}` : "Жанры: нет данных");
   setText("[data-desc]", game.desc || "Описание в наборе данных отсутствует.");
+  initTranslate({
+    button: $("[data-translate]"),
+    target: $("[data-desc]"),
+    status: $("[data-translate-status]"),
+    fallback: $("[data-translate-link]"),
+    text: game.desc || "",
+  });
   $("[data-cover]").replaceWith(Object.assign(createCover(game), { className: "game-hero__cover" }));
   $("[data-wish]").replaceChildren(createWishButton(game, (m) => { $("[data-live]").textContent = m; }));
 
